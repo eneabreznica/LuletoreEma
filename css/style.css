@@ -19,7 +19,6 @@ h1, h2, h3 {
   font-family: Georgia, serif;
 }
 
-/* butoni */
 .btn {
   display: inline-block;
   background: #c2185b;
@@ -33,7 +32,7 @@ h1, h2, h3 {
   background: #880e4f;
 }
 
-/* menuja lart */
+
 .header {
   display: flex;
   justify-content: space-between;
@@ -65,7 +64,7 @@ h1, h2, h3 {
   display: none;
 }
 
-/* pjesa me titull */
+
 .hero {
   display: flex;
   justify-content: center;
@@ -88,7 +87,7 @@ h1, h2, h3 {
   margin-bottom: 30px;
 }
 
-/* slideri */
+
 .slider-section {
   padding: 70px 8%;
   text-align: center;
@@ -158,7 +157,7 @@ h1, h2, h3 {
   right: 15px;
 }
 
-/* sherbimet */
+
 .features {
   display: flex;
   justify-content: center;
@@ -181,7 +180,7 @@ h1, h2, h3 {
   margin-bottom: 10px;
 }
 
-/* pjesa "Keni nje rast te veqante" */
+
 .cta {
   text-align: center;
   padding: 70px 8%;
@@ -219,4 +218,84 @@ h1, h2, h3 {
   border-top: 4px solid #43a047;
 }
 
+.page-title {
+  text-align: center;
+  padding: 40px 8%;
+  background: #f8e1e7;
+  color: #880e4f;
+}
 
+.shop {
+  display: flex;
+  gap: 30px;
+  padding: 50px 8%;
+}
+
+.sidebar {
+  width: 220px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border-top: 4px solid #43a047;
+}
+
+.sidebar h3 {
+  color: #43a047;
+  margin-bottom: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 8px 0;
+}
+
+.products {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.product {
+  width: 250px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product h3 {
+  margin: 15px 0 5px;
+}
+
+.price {
+  color: #c2185b;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.cat-title {
+  width: 100%;
+  color: #880e4f;
+  border-bottom: 2px solid #43a047;
+  padding-bottom: 5px;
+  margin-top: 20px;
+}
+
+.sidebar a:hover {
+  color: #43a047;
+}
+
+html {
+  scroll-behavior: smooth;
+}
