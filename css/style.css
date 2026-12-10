@@ -344,3 +344,54 @@ html {
   cursor: pointer;
   margin-top: 10px;
 }
+
+.form-section {
+  display: flex;
+  justify-content: center;
+  padding: 50px 8%;
+}
+
+.form-box {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  border-top: 4px solid #43a047;
+}
+
+.form-box h3 {
+  color: #43a047;
+  margin-bottom: 10px;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="password"],
+.form-box select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.options {
+  display: flex;
+  gap: 20px;
+}
+
+.form-box button {
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.form-link {
+  text-align: center;
+  font-size: 14px;
+}
+
+.form-link a {
+  color: #c2185b;
+}
