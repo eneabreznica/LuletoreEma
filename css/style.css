@@ -299,3 +299,48 @@ h1, h2, h3 {
 html {
   scroll-behavior: smooth;
 }
+
+.contact {
+  display: flex;
+  gap: 30px;
+  padding: 50px 8%;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  border-top: 4px solid #43a047;
+}
+
+.contact-info h3,
+.contact-form h3 {
+  color: #43a047;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.contact-form button {
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
