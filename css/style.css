@@ -394,4 +394,37 @@ html {
 
 .form-link a {
   color: #c2185b;
+
+  .password-box {
+  display: flex;
+  gap: 8px;
+}
+
+.password-box input {
+  flex: 1;
+}
+
+.password-box button {
+  margin-top: 0;
+  padding: 0 12px;
+  background: #f8e1e7;
+  color: #880e4f;
+  border-radius: 8px;
+}
+}
+.password-box {
+  display: flex;
+  gap: 8px;
+}
+
+.password-box input {
+  flex: 1;
+}
+
+.password-box button {
+  margin-top: 0;
+  padding: 0 12px;
+  background: #f8e1e7;
+  color: #880e4f;
+  border-radius: 8px;
 }
